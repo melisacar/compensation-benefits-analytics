@@ -1,3 +1,10 @@
+data/raw/
+data/processed/
+.ipynb_checkpoints/
+.venv/
+*.tmp
+~$*.xlsx
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
